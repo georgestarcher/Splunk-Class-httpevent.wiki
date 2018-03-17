@@ -1,5 +1,7 @@
 `from splunk_http_event_collector import http_event_collector `
+
 `import random`
+
 `import json`
 
 `def commitCrime():`
