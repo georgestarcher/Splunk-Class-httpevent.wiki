@@ -5,10 +5,10 @@
 
 `def commitCrime():`
 
-    `# list of sample values`
-    `suspects = ['Miss Scarett','Professor Plum','Miss Peacock','Mr. Green','Colonel Mustard','Mrs. White']`
-    `weapons = ['candlestick','knife','lead pipe','revolver','rope','wrench']`
-    `rooms = ['kitchen','ballroom','conservatory','dining room','cellar','billiard room','library','lounge','hall','study']`
+    # list of sample values
+    suspects = ['Miss Scarett','Professor Plum','Miss Peacock','Mr. Green','Colonel Mustard','Mrs. White']
+    weapons = ['candlestick','knife','lead pipe','revolver','rope','wrench']
+    rooms = ['kitchen','ballroom','conservatory','dining room','cellar','billiard room','library','lounge','hall','study']`
 
     `return {"killer":random.choice(suspects), "weapon":random.choice(weapons), "location":random.choice(rooms), "victim":"Mr Boddy"}`
 
