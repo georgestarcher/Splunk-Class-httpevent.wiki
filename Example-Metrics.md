@@ -1,4 +1,4 @@
-
+http://www.georgestarcher.com/splunk-metrics-getting-data-in-my-hec-class/
 
 `testevent = http_event_collector(http_event_collector_key, http_event_collector_host)`
 
