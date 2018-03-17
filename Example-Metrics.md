@@ -1,21 +1,18 @@
-http://www.georgestarcher.com/splunk-metrics-getting-data-in-my-hec-class/
+# Reference Link:
 
-`testevent = http_event_collector(http_event_collector_key, http_event_collector_host)`
+* http://www.georgestarcher.com/splunk-metrics-getting-data-in-my-hec-class/
 
-`# Start event payload and add the metadata information`
-`payload = {}`
-`payload.update({"source":"witness"})`
-`payload.update({"host":"laptop"})`
-`payload.update({"event":"metric"})`
+# Summary:
 
-`# Report 50,000 Crimes`
-`# Do NOT make more than 99,999 events in same timestamp.`
-`# It will cause Splunk to error on any searches due to more 100K or more events in the index for the same timestamp.`
+You can use this HEC class to send to the Splunk Metric store introduced in Splunk v7.
 
-`for i in range(50000):`
-    `metrics = {}`
-    `metrics.update({"metric_name":"victims"})`
-    `metrics.update({"_value":i%25})`
-    `payload.update({"fields":metrics})`
-    `testevent.batchEvent(payload)`
-`testevent.flushBatch()`
+The key points are:
+
+1. Set the "event" payload field to "metric" in lowercase.
+2. Form a JSON dict with the required fields:
+* "metric_name" = the string name of your metric measurement field
+* "_value" = the numeric measurement value for your field.
+3. You can optionally add other fields your JSON dict and those are "dimensions" for the metric.
+4. Put your built JSON dict into the payload field "fields".
+
+If you look closely you will realize that you are making a payload for HEC that is ONLY index time only data, no raw event data. That is the essence of the Splunk Metrics Store. A special index that holds no raw data for normal searching. Just fast index time data.
