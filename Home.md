@@ -1,1 +1,1 @@
-Welcome to the Splunk-Class-httpevent wiki!
+To HEC with it all.
