@@ -15,4 +15,4 @@ The key points are:
 3. You can optionally add other fields your JSON dict and those are "dimensions" for the metric.
 4. Put your built JSON dict into the payload field "fields".
 
-If you look closely you will realize that you are making a payload for HEC that is ONLY index time only data, no raw event data. That is the essence of the Splunk Metrics Store. A special index that holds no raw data for normal searching. Just fast index time data.
+If you look closely you will realize that you are making a payload for HEC that is ONLY index time data, no raw event data. That is the essence of the Splunk Metrics Store. A special index that holds no raw data for normal searching. Just fast index time data.
