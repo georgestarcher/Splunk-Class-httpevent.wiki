@@ -17,6 +17,7 @@
 `http_event_collector_host = "localhost"`
 
 `testevent = http_event_collector(http_event_collector_key, http_event_collector_host)`
+
 `testevent.popNullFields = True`
 
 `# Start event payload and add the metadata information`
