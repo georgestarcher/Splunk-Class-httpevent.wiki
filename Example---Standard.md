@@ -10,7 +10,7 @@
     weapons = ['candlestick','knife','lead pipe','revolver','rope','wrench']
     rooms = ['kitchen','ballroom','conservatory','dining room','cellar','billiard room','library','lounge','hall','study']`
 
-    `return {"killer":random.choice(suspects), "weapon":random.choice(weapons), "location":random.choice(rooms), "victim":"Mr Boddy"}`
+    return {"killer":random.choice(suspects), "weapon":random.choice(weapons), "location":random.choice(rooms), "victim":"Mr Boddy"}
 
 `# Create event collector object, default SSL and HTTP Event Collector Port`
 `http_event_collector_key = "4D14F8D9-D788-4E6E-BF2D-D1A46441242E"`
